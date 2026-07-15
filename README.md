@@ -1,2 +1,2 @@
 # psychic-octo-barnacle
-A place with psychic‑octo‑barnacle stuff
+A lightweight starter repository for building and shipping small experiments.
